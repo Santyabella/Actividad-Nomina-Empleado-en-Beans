@@ -1,0 +1,161 @@
+@charset "UTF-8";
+
+body{
+
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background:
+        linear-gradient(
+            rgba(15, 23, 42, 0.80),
+            rgba(15, 23, 42, 0.80)
+        ),
+        url("/NominaEmpleadosBeans/resources/img/fondo.png");;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    margin: 0;
+    padding: 0;
+
+    color: #2c3e50;
+}
+
+/* TITULOS */
+
+h1{
+    text-align: center;
+    margin-top: 35px;
+    font-size: 42px;
+
+    color: #60a5fa;
+
+    text-shadow:
+        2px 2px 8px rgba(0,0,0,0.8);
+}
+
+h2{
+    text-align: center;
+
+    color: #e2e8f0;
+
+    font-weight: normal;
+    margin-bottom: 35px;
+
+    text-shadow:
+        1px 1px 6px rgba(0,0,0,0.8);
+}
+
+/* CONTENEDOR FORMULARIO */
+
+.formulario{
+    width: 600px;
+    margin: auto;
+    background: rgba(255,255,255,0.96);
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.12);
+    border-top: 8px solid #1e3a5f;
+}
+
+/* GRID DEL FORMULARIO */
+
+.form-grid{
+    width: 100%;
+}
+
+.form-grid td{
+    padding: 12px;
+    border: none;
+}
+
+/* LABELS */
+
+label{
+    font-weight: bold;
+    color: #1e3a5f;
+}
+
+/* INPUTS */
+
+input[type="text"],
+select{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: #f8fafc;
+}
+
+input[type="text"]:focus,
+select:focus{
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0px 0px 5px rgba(37,99,235,0.4);
+}
+
+/* BOTONES */
+
+input[type="submit"],
+input[type="reset"],
+button{
+    background: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin-top: 18px;
+    margin-right: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+button:hover{
+    background: #16324f;
+}
+
+/* TABLA NOMINA */
+
+.tabla-nomina{
+    width: 90%;
+    margin: auto;
+    margin-top: 30px;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.12);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.tabla-nomina th{
+    background: #1e3a5f;
+    color: white;
+    padding: 14px;
+}
+
+.tabla-nomina td{
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabla-nomina tr:nth-child(even){
+    background: #f8fafc;
+}
+
+.tabla-nomina tr:hover{
+    background: #dbeafe;
+}
+
+/* CONTENEDOR TABLA */
+
+.contenedor-tabla{
+    width: 95%;
+    margin: auto;
+}

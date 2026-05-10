@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:f="jakarta.faces.core">
+
+    <h:head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0"/>
+           
+
+        <title>Nómina Empleados</title>
+        
+        <h:outputStylesheet library="css"
+                        name="style.css"/>
+        
+    </h:head>
+
+    <h:body>
+
+        <h1>Datos del Empleado</h1>
+        <h2>Ingrese sus datos para el cálculo de la nómina</h2>
+
+        <h:form styleClass="formulario">
+
+            <h:panelGrid columns="1"
+             styleClass="form-grid">
+
+                <!-- ID -->
+                <h:outputLabel value="Identificación:" for="id"/>
+
+                <h:inputText id="id"
+                             value="#{dto.nomina.id}"
+                             required="true"/>
+
+                <h:message for="id"
+                           style="color:red"/>
+
+                <!-- NOMBRE -->
+                <h:outputLabel value="Nombre:" for="nombre"/>
+
+                <h:inputText id="nombre"
+                             value="#{dto.nomina.nombre}"/>
+
+                <h:message for="nombre"
+                           style="color:red"/>
+
+                <!-- SALARIO -->
+                <h:outputLabel value="Salario:" for="salario"/>
+
+                <h:selectOneMenu id="salario"
+                                 value="#{dto.nomina.salarioBasico}">
+
+                    <f:selectItem itemValue="1750000"
+                                  itemLabel="1750000"/>
+
+                    <f:selectItem itemValue="2000000"
+                                  itemLabel="2000000"/>
+
+                    <f:selectItem itemValue="2500000"
+                                  itemLabel="2500000"/>
+
+                    <f:selectItem itemValue="3000000"
+                                  itemLabel="3000000"/>
+
+                    <f:selectItem itemValue="4000000"
+                                  itemLabel="4000000"/>
+
+                    <f:selectItem itemValue="5000000"
+                                  itemLabel="5000000"/>
+
+                </h:selectOneMenu>
+
+                <h:message for="salario"
+                           style="color:red"/>
+
+                <!-- DIAS -->
+                <h:outputLabel value="Días Trabajados:" for="dias"/>
+
+                <h:inputText id="dias"
+                             value="#{dto.nomina.dias}"/>
+
+                <h:message for="dias"
+                           style="color:red"/>
+
+            </h:panelGrid>
+
+            <br/>
+
+            <!-- BOTONES -->
+            
+            	<h:commandButton value="Guardar"
+            		action="#{dto.guardar}" />
+
+            	<h:commandButton value="Buscar" action="#{dto.buscar}" />
+
+            	<h:commandButton value="Actualizar"
+            		action="#{dto.actualizar}" />
+
+            	<h:commandButton value="Eliminar"
+            		action="#{dto.eliminar}" />
+
+            	<h:commandButton value="Ver Nómina"
+                 action="nominaEmpleados.xhtml?faces-redirect=true"
+                 immediate="true"/>
+
+            	<h:commandButton value="Limpiar" type="reset" />
+            
+        </h:form>
+
+    </h:body>
+
+</html>
